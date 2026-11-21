@@ -10,7 +10,15 @@
                            "version":  "1.0.0",
                            "description":  "自動推算 maimai 譜面左右手順（L / R / BOTH），提供虛擬雙手游標與移動軌跡、主圓盤手順角標及視覺化編輯器手順提示。",
                            "file":  "Extensions/com.susuy0725.hand-hint-engine-1.0.0.zip",
-                           "sha256":  "8ae67113f2b906d11a9df79301a651b933f7b9b37e15f321b9aed938def65b28"
+                           "sha256":  "0c75becdee857d0cbbd2b876f9f8fe4345a825db8cfd745ad0682dca3c6f51cb"
+                       },
+                       {
+                           "id":  "com.susuy0725.pattern-indicator",
+                           "name":  "譜面配置指示器",
+                           "version":  "1.0.0",
+                           "description":  "結合手順解析引擎，即時解析十大譜面配置（物量、爆發、散打、掃鍵、縱連、錯位、反手、手順動線、星星陣、複合技術），依反手／散打／手順流暢度推估整體難度，並以分類類圖與強度時間軸直觀呈現。",
+                           "file":  "Extensions/com.susuy0725.pattern-indicator-1.0.0.zip",
+                           "sha256":  "2ff73e85fe68af0e5db3885cacbe72eb56bdad2d37ad44c46d11a0bf3913fb3e"
                        }
                    ]
 }
