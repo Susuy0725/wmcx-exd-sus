@@ -1,0 +1,25 @@
+{
+  "id": "com.susuy0725.pattern-indicator",
+  "name": "譜面配置指示器",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "description": "結合手順解析引擎，即時解析十大譜面配置（物量、爆發、散打、掃鍵、縱連、錯位、反手、手順動線、星星陣、複合技術），依反手／散打／手順流暢度推估整體難度，並以分類類圖與強度時間軸直觀呈現。",
+  "author": "Susuy0725",
+  "entry": "index.js",
+  "runtime": "trusted",
+  "homepage": "https://github.com/Susuy0725/wmcx-exd-sus",
+  "permissions": [
+    "chart:read",
+    "view:read",
+    "playback:read",
+    "playback:seek",
+    "commands:register",
+    "events:subscribe",
+    "ui:menu",
+    "ui:popover",
+    "ui:overlay",
+    "ui:toast",
+    "i18n:register",
+    "storage"
+  ]
+}

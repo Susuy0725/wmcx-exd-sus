@@ -1,10 +1,15 @@
 param(
+    [string]$ExtensionDir = ".",
     [string]$OutDir = "dist"
 )
 
 $ErrorActionPreference = "Stop"
+$ProgressPreference = "SilentlyContinue"
 
-$manifest = Get-Content -Raw -Encoding UTF8 "manifest.json" | ConvertFrom-Json
+$manifestPath = Join-Path $ExtensionDir "manifest.json"
+$manifest = Get-Content -Raw -Encoding UTF8 $manifestPath | ConvertFrom-Json
+$entryRel = if ($manifest.entry) { [string]$manifest.entry } else { "index.js" }
+$entryPath = Join-Path $ExtensionDir $entryRel
 $pkgName = "$($manifest.id)-$($manifest.version).zip"
 
 if (-not (Test-Path $OutDir)) {
@@ -12,7 +17,7 @@ if (-not (Test-Path $OutDir)) {
 }
 
 $destPath = Join-Path $OutDir $pkgName
-Compress-Archive -Path "manifest.json", "index.js" -DestinationPath $destPath -Force
+Compress-Archive -Path $manifestPath, $entryPath -DestinationPath $destPath -Force
 
 $hash = (Get-FileHash -Path $destPath -Algorithm SHA256).Hash.ToLowerInvariant()
 Write-Host "Packed: $destPath"
